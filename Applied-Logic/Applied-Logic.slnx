@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Exercise #31/">
+    <Project Path="Lower_Triangular/Lower_Triangular.csproj" Id="c49bf9a5-0ea1-47bc-96a5-fa221b400ae9" />
+  </Folder>
+  <Folder Name="/Exercise 34/">
+    <Project Path="Hourglass/Hourglass.csproj" Id="09179c83-2b76-4495-bb1d-8ee700d5f623" />
+  </Folder>
+  <Project Path="Shared/Shared.csproj" Id="d0508546-db2f-4484-b9eb-b63feee4df37" />
+</Solution>
